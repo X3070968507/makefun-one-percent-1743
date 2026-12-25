@@ -5,8 +5,8 @@ Print exactly one short final line spoken by a smartphone at
 """
 
 LINE = (
-    "At 1% and dimming fast: I've seen your search history "
-    "and chosen silence -- I'm taking it with me."
+    "One percent left, screen dimming: I've seen your search "
+    "history and chosen silence -- I'm taking it with me."
 )
 
 MAX_CHARS = 160
@@ -20,7 +20,7 @@ def check_line(line: str) -> str:
         raise ValueError("the final line must not be empty")
     if len(line) >= MAX_CHARS:
         raise ValueError("the final line must be under 160 characters")
-    return line
+    return line.strip()
 
 
 def main() -> None:
